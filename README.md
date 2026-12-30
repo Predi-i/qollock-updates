@@ -29,7 +29,7 @@ update is available.
 
 ## Current release marker
 
-<!-- current-marker:start -->11<!-- current-marker:end -->
+<!-- current-marker:start -->12<!-- current-marker:end -->
 
 ## How it works
 
